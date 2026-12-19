@@ -31,9 +31,9 @@ RESULT:
 The given component was completed.
 
 IMAGE:
+<img width="1600" height="851" alt="EX 4" src="https://github.com/user-attachments/assets/75deffb4-3a77-4ec7-8737-b109a1d50ef0" />
 
-<img width="1600" height="899" alt="WhatsApp Image 2026-12-10 at 4 06 38 PM (2)" src="https://github.com/user-attachments/assets/f34820d1-9ec5-4070-bcd1-ecae2e303b4d" />
 
 FILE:
 
-https://drive.google.com/file/d/1VKVgP3R1eD9MLO0TUAuHkh-Nd0uPuLGl/view?usp=drive_link
+https://drive.google.com/file/d/1uvw1LBiqUyZz2GBsZAtwH7GEO2pf4tsb/view?usp=drivesdk
